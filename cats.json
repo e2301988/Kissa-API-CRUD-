@@ -25,5 +25,14 @@
     "color": "Harmaa-raidallinen",
     "personality": "Leikkisä ja energinen",
     "owner": "Anna Korhonen"
+  },
+  {
+    "name": "Karvinen",
+    "breed": "Maatiaiskissa",
+    "age": 1,
+    "color": "Musta",
+    "personality": "Vilkas ja utelias",
+    "owner": "Timo Tei",
+    "id": 4
   }
 ]
